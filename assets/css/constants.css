@@ -1,0 +1,22 @@
+/*
+ * Constants
+ *
+ * Keep colors and reusable theme values here.
+ */
+:root {
+  --theme-color-primary: #3E2318;
+  --theme-color-secondary: #FAF3E0;
+  --theme-button-color-primary: #917043;
+  --theme-button-color-secondary: #A6A89A;
+
+  --theme-background-color: #FAF3E0;
+  --theme-transition: all 0.3s ease-in-out;
+  
+  --theme-font-family-body: 'Poppins', sans-serif;
+  --theme-font-family-button: 'Poppins', :sans-serif;
+  --theme-font-family-heading: 'Fututra', sans-serif;
+
+  --theme-font-size-heading: 2.4rem;
+  --theme-font-size-body: 1.5rem;
+  --theme-font-size-body-heading: 2.5rem;
+}
