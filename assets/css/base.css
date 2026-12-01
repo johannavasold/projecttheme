@@ -15,7 +15,7 @@
   min-height: 100vh;
 }
 body {
-  background-color: #FAF3E0;
+  background-color: #4b422a;
   font-family: var(--sds-typography-font-family-body, var(--theme-font-family-body));
   font-size: var(--sds-typography-font-size-body, var(--theme-font-size-body));
 }
