@@ -17,13 +17,14 @@ $background_url = $background_id ? wp_get_attachment_image_url($background_id, '
 $background_style = $background_url
   ? ' style="background-image:url(' . esc_url($background_url) . ')"'
   : '';
+$heading_tag = is_front_page() ? 'h1' : 'h2';
 ?>
 
 <div class="introduction-text__inner"<?php echo $background_style; ?>>
   <?php if ($title): ?>
-    <h2 class="introduction-text__title">
+    <<?php echo tag_escape($heading_tag); ?> class="introduction-text__title">
       <?php echo esc_html($title); ?>
-    </h2>
+    </<?php echo tag_escape($heading_tag); ?>>
   <?php endif; ?>
 
   <?php if ($cta_url): ?>

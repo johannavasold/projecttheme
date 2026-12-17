@@ -24,7 +24,7 @@
   ?>
 
   <footer id="colophon" class="site-footer">
-    <div class="footer-subpages container-lg">
+    <nav class="footer-subpages container-lg" aria-label="<?php esc_attr_e( 'Footer navigation', 'projecttheme' ); ?>">
       <a class="footer-subpage footer-subpage--pigeons" href="<?php echo esc_url( $footer_pigeons_url ); ?>">
         <img
           src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/footer/pigeons-star.png' ); ?>"
@@ -54,9 +54,9 @@
         >
         <span class="footer-subpage__label"><?php esc_html_e( 'about us', 'projecttheme' ); ?></span>
       </a>
-    </div>
+    </nav>
 
-    <div class="footer-legal">
+    <nav class="footer-legal" aria-label="<?php esc_attr_e( 'Legal information', 'projecttheme' ); ?>">
       <a class="footer-legal__link" href="<?php echo esc_url( home_url( '/impressum/' ) ); ?>">
         <?php esc_html_e( 'Impressum', 'projecttheme' ); ?>
       </a>
@@ -64,7 +64,7 @@
       <a class="footer-legal__link" href="<?php echo esc_url( home_url( '/privacy-policy/' ) ); ?>">
         <?php esc_html_e( 'Privacy Policy', 'projecttheme' ); ?>
       </a>
-    </div>
+    </nav>
   </footer><!-- #colophon -->
 </div><!-- #page -->
 

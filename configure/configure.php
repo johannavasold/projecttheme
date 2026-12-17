@@ -46,6 +46,35 @@ function custom_setup() {
 add_action('after_setup_theme', 'custom_setup');
 
 /**
+ * Give the About page a stable class for page-specific styling.
+ */
+function projecttheme_about_page_body_class( $classes ) {
+    $page = get_queried_object();
+
+    if ( ! is_page() || ! $page instanceof WP_Post ) {
+        return $classes;
+    }
+
+    $about_slugs = array( 'about', 'about-us' );
+    $is_about_page = in_array( $page->post_name, $about_slugs, true )
+        || 0 === strcasecmp( trim( $page->post_title ), 'About us' );
+
+    if ( $is_about_page ) {
+        $classes[] = 'about-us-page';
+    }
+
+    $is_facts_page = 'facts' === $page->post_name
+        || 0 === strcasecmp( trim( $page->post_title ), 'Facts' );
+
+    if ( $is_facts_page ) {
+        $classes[] = 'facts-page';
+    }
+
+    return $classes;
+}
+add_filter( 'body_class', 'projecttheme_about_page_body_class' );
+
+/**
  * Set the theme's recommended WordPress media sizes once.
  */
 function projecttheme_configure_media_sizes() {

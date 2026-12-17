@@ -21,23 +21,22 @@
     </div><!-- .site-branding -->
 
     <nav id="site-navigation" class="main-navigation nav-desktop" aria-label="<?php esc_attr_e( 'Primary navigation', 'textdomaintomodify' ); ?>">
-      <button
-        class="menu-toggle"
-        type="button"
-        aria-controls="menu-main"
-        aria-expanded="false"
-      >
-        <span class="menu-toggle-label"><?php esc_html_e( 'Menu', 'textdomaintomodify' ); ?></span>
-        <span class="menu-toggle-icon" aria-hidden="true">
-          <span></span><span></span><span></span>
-        </span>
-      </button>
-
       <div class="nav-desktop__menu">
         <a class="nav-desktop__page-name" href="<?php echo esc_url( home_url( '/' ) ); ?>"<?php echo is_front_page() ? ' aria-current="page"' : ''; ?>>
           pigeons
         </a>
         <span class="nav-desktop__divider" aria-hidden="true"></span>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-controls="menu-main"
+          aria-expanded="false"
+        >
+          <span class="menu-toggle-label"><?php esc_html_e( 'Menu', 'textdomaintomodify' ); ?></span>
+          <span class="menu-toggle-icon" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+        </button>
         <?php
         wp_nav_menu(
           array(

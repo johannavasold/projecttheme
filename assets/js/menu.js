@@ -82,4 +82,13 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
+
+  if (window.matchMedia('(max-width: 767.98px)').matches) {
+    document.querySelectorAll('.more-facts-desktop').forEach((component, index) => {
+      if (index > 1) return;
+      const button = component.querySelector('.more-facts-desktop__preview');
+      component.classList.add('is-open');
+      button?.setAttribute('aria-expanded', 'true');
+    });
+  }
 });
