@@ -12,7 +12,7 @@
   margin: 0 0 0 calc(50% - 50vw);
   padding: 0 !important;
   overflow: hidden;
-  background-color: #3E2318;
+  background-color: rgba(62, 35, 24, 0.9);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -47,7 +47,7 @@
   margin: 0;
   padding: 18px 0;
   color: var(--theme-color-secondary);
-  font-family: var(--theme-font-family-heading);
+  font-family: 'Poppin', sans-serif;
   font-size: clamp(64px, 12.7vw, 130px);
   font-weight: 400;
   line-height: 1;
@@ -133,7 +133,7 @@
   margin: 0;
   padding: 18px 0;
   color: var(--theme-color-primary);
-  font-family: var(--theme-font-family-body);
+  font-family: 'Poppin', sans-serif;
   font-size: clamp(64px, 12.7vw, 130px);
   font-weight: 400;
   line-height: 1;
@@ -228,7 +228,7 @@
   margin-left: auto;
   align-items: flex-start;
   overflow: hidden;
-  padding: 36px 0;
+  padding: 25.2px 0;
   box-sizing: border-box;
 }
 
@@ -251,13 +251,49 @@
   font-family: var(--theme-font-family-body);
   font-size: 24px;
   font-weight: 300;
-  line-height: 36px;
+  line-height: 1.44;
   letter-spacing: 0;
   white-space: nowrap;
   text-align: left;
 }
 
+.home .facts-desktop__inner {
+  width: min(1200px, 100%);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(28.8px, 4.8vw, 67.2px);
+}
+
+.home .facts-desktop__visual,
+.home .facts-desktop__content {
+  width: auto;
+  max-width: none;
+  margin: 0;
+  flex: 1 1 0;
+}
+
+.home .facts-desktop__content {
+  padding: 25.2px 0;
+}
+
+.home .facts-desktop__value,
+.home .facts-desktop__text {
+  white-space: normal;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+
+.home .facts_desktop:first-of-type .facts-desktop__content {
+  transform: translateY(40%);
+}
+
 @media (max-width: 991.98px) {
+  .home .facts-desktop__inner {
+    flex-direction: column;
+  }
+
   .facts_desktop {
     padding-top: 64px;
     padding-bottom: 64px;
@@ -440,7 +476,7 @@
 .more-facts-desktop__title {
   display: block;
   max-width: 100%;
-  font-family: var(--theme-font-family-body);
+  font-family: 'Poppin', sans-serif;
   font-size: clamp(64px, 8.5vw, 128px);
   font-weight: 250;
   line-height: 192px;
@@ -453,11 +489,11 @@
 .more-facts-desktop__text {
   display: none;
   max-width: 1419px;
-  margin-top: 24px;
+  margin-top: 19.2px;
   font-family: var(--theme-font-family-body);
   font-size: 24px;
   font-weight: 300;
-  line-height: 36px;
+  line-height: 1.44;
   letter-spacing: 0;
 }
 
@@ -498,7 +534,7 @@
   position: static;
   display: block;
   max-width: 1419px;
-  margin: 24px 0 0;
+  margin: 19.2px 0 0;
   max-height: 300px;
   opacity: 1;
   transition: opacity 0.5s ease;
@@ -553,6 +589,18 @@
     left: 20px;
     right: 20px;
     top: 180px;
+  }
+}
+
+@media (min-width: 768px) {
+  .more-facts-desktop__text,
+  .more-facts-desktop.is-open .more-facts-desktop__text {
+    width: 720px;
+    max-width: calc(100% - 84px);
+    font-family: 'Poppins', sans-serif;
+    font-size: 24px;
+    font-weight: 300;
+    line-height: 1.44;
   }
 }
 
@@ -712,10 +760,10 @@
 
 /* Petition sheet */
 .petition_sheet {
-  width: 100vw;
+  width: 50vw;
   min-height: 369px;
   margin: 0 0 0 calc(50% - 50vw);
-  padding: 25px 60px 86px !important;
+  padding: 25px 60px 60px !important;
   box-sizing: border-box;
   background: var(--theme-color-secondary);
 }
@@ -739,9 +787,9 @@
   max-width: none;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  column-gap: 40px;
-  row-gap: 35px;
-  padding: 25px 37px;
+  column-gap: 24px;
+  row-gap: 24px;
+  padding: 20px 37px;
   box-sizing: border-box;
 }
 
@@ -782,34 +830,38 @@
 }
 
 .petition-sheet__button {
-  width: 274px;
-  height: 84px;
+  width: 164px;
+  height: 50px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   margin-left: 37px;
-  border: 0;
-  border-radius: 40px;
+  border: 1px solid transparent;
+  border-radius: 24px;
   background: var(--theme-button-color-primary);
   color: var(--theme-color-secondary);
   font-family: var(--theme-font-family-button);
-  font-size: 32px;
+  font-size: 19.2px;
   font-weight: 600;
   line-height: 1;
   text-decoration: none;
   cursor: pointer;
-  transition: background-color 0.2s ease, color 0.2s ease;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
 
 .petition-sheet__button:hover,
+.petition-sheet__button:focus,
 .petition-sheet__button:focus-visible,
 .petition-sheet__button:active {
-  background: var(--theme-button-color-secondary);
-  color: #fff;
+  background: var(--theme-color-secondary);
+  color: var(--theme-button-color-primary);
+  border-color: var(--theme-button-color-primary);
 }
 
 @media (max-width: 575.98px) {
   .petition_sheet {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
     min-height: auto;
     padding: 24px 24px 48px !important;
   }
@@ -835,10 +887,10 @@
   }
 
   .petition-sheet__button {
-    width: 236px;
-    height: 72px;
+    width: 142px;
+    height: 43px;
     margin-left: 0;
-    font-size: 24px;
+    font-size: 14.4px;
   }
 }
 
@@ -1029,5 +1081,108 @@
   .contact-sheet__label,
   .contact-sheet__value {
     top: 0;
+  }
+}
+
+/* Homepage: Bilder 40% größer */
+.home #content .img-fluid,
+.home #content .intro-image,
+.home #content .facts-desktop__image,
+.home #content .subpage-button__image,
+.home #content .projecttheme-image-slider .carousel-item img {
+  width: 203.84%;
+  max-width: 203.84%;
+  height: auto;
+  display: block;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.home .facts_desktop + .facts_desktop {
+  padding-top: 196px;
+}
+
+@media (max-width: 991.98px) {
+  .home .facts_desktop + .facts_desktop {
+    padding-top: 140px;
+  }
+}
+
+/* Legal pages: 20% larger text line-height */
+body.page-impressum .site-main p,
+body.page-impressum .site-main li,
+body.page-impressum .site-main div,
+body.page-privacy-policy .site-main p,
+body.page-privacy-policy .site-main li,
+body.page-privacy-policy .site-main div {
+  line-height: 1.8;
+}
+
+body.page-impressum .site-main,
+body.page-privacy-policy .site-main {
+  line-height: 1.8;
+}
+
+body.page-impressum .content__text,
+body.page-privacy-policy .content__text {
+  line-height: 43.2px;
+}
+
+/* Legal pages: text limited to 75% of the viewport width */
+body.page-impressum .site-main .container-lg,
+body.page-privacy-policy .site-main .container-lg {
+  width: 75%;
+  max-width: 75%;
+}
+
+@media (max-width: 991.98px) {
+  body.page-impressum .site-main .container-lg,
+  body.page-privacy-policy .site-main .container-lg {
+    width: 82%;
+    max-width: 82%;
+  }
+}
+
+@media (max-width: 575.98px) {
+  body.page-impressum .site-main .container-lg,
+  body.page-privacy-policy .site-main .container-lg {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+/* Legal pages: keep page text to 75% of the screen */
+body[class*="page-impressum"] .site-main .section,
+body[class*="page-privacy-policy"] .site-main .section,
+body[class*="page-impressum"] .site-main .container-lg,
+body[class*="page-privacy-policy"] .site-main .container-lg {
+  width: 75% !important;
+  max-width: 75% !important;
+}
+
+body[class*="page-impressum"] .site-main .section,
+body[class*="page-privacy-policy"] .site-main .section {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (max-width: 991.98px) {
+  body[class*="page-impressum"] .site-main .section,
+  body[class*="page-privacy-policy"] .site-main .section,
+  body[class*="page-impressum"] .site-main .container-lg,
+  body[class*="page-privacy-policy"] .site-main .container-lg {
+    width: 82% !important;
+    max-width: 82% !important;
+  }
+}
+
+@media (max-width: 575.98px) {
+  body[class*="page-impressum"] .site-main .section,
+  body[class*="page-privacy-policy"] .site-main .section,
+  body[class*="page-impressum"] .site-main .container-lg,
+  body[class*="page-privacy-policy"] .site-main .container-lg {
+    width: 100% !important;
+    max-width: 100% !important;
   }
 }

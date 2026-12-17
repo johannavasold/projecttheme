@@ -11,7 +11,10 @@
 <?php wp_body_open(); ?>
 <div id="page" class="site">
 
-  <header id="masthead" class="site-header">
+  <?php
+  $legal_page_header = is_page(array('impressum', 'privacy-policy')) ? ' is-inverted' : '';
+  ?>
+  <header id="masthead" class="site-header<?php echo esc_attr($legal_page_header); ?>">
     <div class="site-branding">
       <?php get_template_part( 'template-parts/components/logo' ); ?>
 

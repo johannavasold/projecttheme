@@ -34,30 +34,70 @@ footer {
   display: block;
   width: 100%;
   height: auto;
+  transform: scale(1.7);
+  transform-origin: center;
 }
 
 .footer-subpage--pigeons {
-  width: 374px;
+  width: 486.2px;
 }
 
 .footer-subpage--petition {
-  width: 356px;
+  width: 462.8px;
 }
 
 .footer-subpage--about {
-  width: 395px;
+  width: 513.5px;
 }
 
 .footer-subpage__label {
   position: absolute;
-  left: 50%;
+  left: 45%;
   top: 50%;
   transform: translate(-50%, -50%);
   font-family: var(--theme-font-family-body);
-  font-size: 32px;
+  font-size: 30.4px;
   font-weight: 600;
   line-height: 1;
   white-space: nowrap;
+}
+
+.footer-subpage--petition .footer-subpage__label {
+  left: 48%;
+}
+
+.footer-subpage--about .footer-subpage__label {
+  left: 46%;
+}
+
+.footer-legal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding: 0 24px 48px;
+}
+
+.footer-legal__link {
+  color: var(--theme-color-secondary);
+  font-family: var(--theme-font-family-body);
+  font-size: 18px;
+  line-height: 1.4;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.footer-legal__separator {
+  color: var(--theme-color-secondary);
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.footer-legal__link:hover,
+.footer-legal__link:focus,
+.footer-legal__link:active {
+  color: var(--theme-color-secondary);
+  opacity: 0.75;
 }
 
 @media (min-width: 767px) {
@@ -79,7 +119,7 @@ footer {
   }
 
   .footer-subpage__label {
-    font-size: 28px;
+    font-size: 26.6px;
   }
 }
 
@@ -97,6 +137,6 @@ footer {
   }
 
   .footer-subpage__label {
-    font-size: 26px;
+    font-size: 24.7px;
   }
 }

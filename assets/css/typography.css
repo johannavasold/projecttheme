@@ -39,8 +39,20 @@ a:active {
   font-style: normal;
 }
 @font-face {
-  font-family: 'Fututra';
-  src: url('../fonts/Futura-Book.woff2') format('woff2'),
-       url('../fonts/Futura-Book.woff') format('woff');
+  font-family: 'poppin';
+  src: url('../fonts/poppin.woff2') format('woff2'),
+       url('../fonts/poppin.woff') format('woff');
   font-style: normal;
 } 
+
+@font-face {
+  font-family: 'Poppin';
+  src: url('font/Poppin-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.intro-title {
+  font-family: 'Poppin', sans-serif;
+}

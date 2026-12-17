@@ -222,3 +222,10 @@ body:not(.admin-bar) #masthead.site-header {
     font-weight: 500 !important;
   }
 }
+
+/* Legal pages: match the logo color to the dark header text */
+body.page-impressum .site-logo,
+body.page-privacy-policy .site-logo,
+#masthead.site-header.is-inverted .site-logo {
+  filter: brightness(0) saturate(100%) sepia(100%) hue-rotate(332deg) saturate(320%) brightness(24%);
+}
